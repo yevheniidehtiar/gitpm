@@ -43,7 +43,7 @@
     "@gitpm/core": "workspace:*",
     "@inquirer/prompts": "^8.7.5",
     "chalk": "^6.0.1",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "ora": "^10.0.0"
   },
   "peerDependencies": {
